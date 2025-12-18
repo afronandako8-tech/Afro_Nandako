@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AFRO NANDAKO — Grupo de Dança</title>
+  <meta name="description" content="AFRO NANDAKO — Grupo de Dança (Afro House) de Angola. Contactos para shows, parcerias e eventos.">
+  <meta property="og:title" content="AFRO NANDAKO — Grupo de Dança">
+  <meta property="og:description" content="AFRO NANDAKO — Afro House • Angola">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <style>
+    :root{
+      --bg:#000; --surface:#111; --muted:#222; --accent:#00ff88; --text:#fff;
+      --max-width:1100px; --radius:8px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0;background:var(--bg);color:var(--text);line-height:1.5}
+    a{color:inherit}
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{left:8px;top:8px;width:auto;height:auto;padding:8px;background:#fff;color:#000;border-radius:4px;z-index:999}
+    header{background:var(--surface);padding:28px 16px;text-align:center}
+    header img{max-width:140px;height:auto;display:block;margin:0 auto 8px}
+    header h1{color:var(--accent);font-size:2.2rem;margin:6px 0}
+    header p{margin:6px 0 0;color:#cfcfcf}
+    nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;background:var(--muted);padding:10px 12px}
+    nav a{color:var(--text);text-decoration:none;font-weight:700;padding:6px 10px;border-radius:6px}
+    nav a:hover, nav a:focus{color:var(--accent);outline:2px solid rgba(0,255,136,0.08)}
+    main{padding:36px 16px;max-width:var(--max-width);margin:0 auto}
+    h2{color:var(--accent);margin-bottom:8px}
+    section{margin-bottom:36px;background:transparent}
+    .membros{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:16px}
+    .card{background:var(--surface);padding:14px;border-radius:var(--radius);border:1px solid rgba(0,255,136,0.12);text-align:center}
+    .ceo{border:2px solid gold;box-shadow:0 0 12px rgba(255,215,0,0.08)}
+    .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+    .galeria img{width:100%;height:auto;border-radius:8px;border:1px solid rgba(0,255,136,0.12);display:block;cursor:pointer}
+    .contact-list{display:flex;flex-direction:column;gap:10px;max-width:320px}
+    .btn{display:inline-block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:700;text-align:center}
+    .btn-phone{background:var(--accent);color:#000}
+    .btn-social{background:#fff;color:#000}
+    footer{text-align:center;padding:20px;background:var(--surface);color:#aaa;margin-top:24px;font-size:0.95rem}
+    /* lightbox */
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,0.85);display:none;align-items:center;justify-content:center;padding:20px;z-index:9999}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:100%;max-height:90vh;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    .lightbox .close{position:absolute;top:18px;right:18px;background:#fff;color:#000;border-radius:6px;padding:8px 10px;font-weight:700;text-decoration:none}
+    @media (min-width:800px){header h1{font-size:2.6rem}}
+    a:focus{outline:3px solid rgba(0,255,136,0.18)}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+
+  <header>
+    <img src="assets/logo.svg" alt="Logotipo AFRO NANDAKO">
+    <h1>AFRO NANDAKO</h1>
+    <p>Grupo de Dança | Estilo Afro House | Angola</p>
+  </header>
+
+  <nav aria-label="Navegação principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#membros">Membros</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main id="main">
+    <section id="sobre" aria-labelledby="sobre-title">
+      <h2 id="sobre-title">Sobre Nós</h2>
+      <p>Somos o grupo <strong>AFRO NANDAKO</strong>, provenientes de Angola. Levamos a cultura afro house ao palco com energia, ritmo e criatividade. Nosso objetivo é espalhar alegria através da dança e elevar a expressão cultural africana.</p>
+    </section>
+
+    <section id="membros" aria-labelledby="membros-title">
+      <h2 id="membros-title">Membros do Grupo</h2>
+      <div class="membros" role="list">
+        <div class="card ceo" role="listitem"><strong>Emy Jota</strong><br>C.E.O<br><small>(usa t-shirt preta nas fotos)</small></div>
+        <div class="card" role="listitem"><strong>Renildo Nandako</strong><br>Sub C.E.O</div>
+        <div class="card" role="listitem"><strong>NIGA STAR</strong><br>Bailarino</div>
+        <div class="card" role="listitem"><strong>Cleusio Nandako</strong><br>Membro</div>
+        <div class="card" role="listitem"><strong>Mödo Nandako</strong><br>Bailarino</div>
+        <div class="card" role="listitem"><strong>Milton Nandako</strong><br>Animador</div>
+        <div class="card" role="listitem"><strong>Dawanny Nandako</strong><br>Bailarino</div>
+        <div class="card" role="listitem"><strong>BENEDILSON Nandako</strong><br>Bailarino</div>
+        <div class="card" role="listitem"><strong>Menino Bonito</strong><br>Bailarino</div>
+      </div>
+    </section>
+
+    <section id="galeria" aria-labelledby="galeria-title">
+      <h2 id="galeria-title">Galeria</h2>
+      <div class="galeria" aria-hidden="false">
+        <img src="assets/foto1.svg" alt="AFRO NANDAKO apresentação 1" loading="lazy">
+        <img src="assets/foto2.svg" alt="AFRO NANDAKO apresentação 2" loading="lazy">
+        <img src="assets/foto3.svg" alt="AFRO NANDAKO apresentação 3" loading="lazy">
+        <img src="assets/foto4.svg" alt="AFRO NANDAKO apresentação 4" loading="lazy">
+        <img src="assets/foto5.svg" alt="AFRO NANDAKO apresentação 5" loading="lazy">
+        <img src="assets/foto6.svg" alt="AFRO NANDAKO apresentação 6" loading="lazy">
+        <img src="assets/foto7.svg" alt="AFRO NANDAKO apresentação 7" loading="lazy">
+        <img src="assets/foto8.svg" alt="AFRO NANDAKO apresentação 8" loading="lazy">
+        <img src="assets/foto9.svg" alt="AFRO NANDAKO apresentação 9" loading="lazy">
+        <img src="assets/foto10.svg" alt="AFRO NANDAKO apresentação 10" loading="lazy">
+      </div>
+    </section>
+
+    <section id="contacto" aria-labelledby="contacto-title">
+      <h2 id="contacto-title">Contacto</h2>
+      <p>Entre em contacto para shows, parcerias e eventos.</p>
+      <div class="contact-list">
+        <a class="btn btn-phone" href="tel:+244973534686" aria-label="Ligar 973 534 686">📞 Ligar 973 534 686</a>
+        <a class="btn btn-phone" href="tel:+244949243072" aria-label="Ligar 949 243 072">📞 Ligar 949 243 072</a>
+        <a class="btn btn-social" href="https://www.tiktok.com/@affronandako" target="_blank" rel="noopener noreferrer">🎶 TikTok — affronandako</a>
+        <a class="btn btn-social" href="https://www.facebook.com/affronandako" target="_blank" rel="noopener noreferrer">📘 Facebook — affro Nandako</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 AFRO NANDAKO — Todos os direitos reservados
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true">
+    <a href="#" class="close" id="lb-close">Fechar</a>
+    <img src="" alt="" id="lb-img">
+  </div>
+
+  <script>
+    // Lightbox simples
+    (function(){
+      const imgs = document.querySelectorAll('.galeria img');
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbClose = document.getElementById('lb-close');
+
+      function open(src, alt){
+        lbImg.src = src;
+        lbImg.alt = alt || '';
+        lb.classList.add('open');
+        lb.setAttribute('aria-hidden','false');
+      }
+      function close(){
+        lb.classList.remove('open');
+        lb.setAttribute('aria-hidden','true');
+        lbImg.src = '';
+      }
+
+      imgs.forEach(img=>{
+        img.addEventListener('click', ()=> open(img.src, img.alt));
+        img.addEventListener('keydown', (e)=>{ if(e.key === 'Enter') open(img.src, img.alt); });
+        img.setAttribute('tabindex','0');
+      });
+
+      lbClose.addEventListener('click', (e)=>{ e.preventDefault(); close(); });
+      lb.addEventListener('click', (e)=>{ if(e.target === lb) close(); });
+      document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') close(); });
+    })();
+  </script>
+</body>
+</html>
